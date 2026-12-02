@@ -1,0 +1,164 @@
+{
+  "repository": "MoonshotAI/kimi-code",
+  "commit": "d9284c04e219b06c94dd627815940672811c23c7",
+  "worktree": "D:\\kc-pr5738\\repo",
+  "pr": "kc#5738",
+  "machine": "DESKTOP-F3H7JHH",
+  "os": "Microsoft Windows 11 Pro Build 26300 Version 10.0.26300",
+  "desktopAppVersion": "1.5.1 (dev unpackaged, Electron 45.1.0 / Chrome 156.0.8078.49)",
+  "monitor": {
+    "label": "PHL 272S9 (\\\\.\\DISPLAY1)",
+    "physicalResolution": "1920x1080",
+    "refreshHz": 60,
+    "displayScalingPercent": 100,
+    "accessibilityTextSizePercent": 117,
+    "electronScaleFactor": 1.1699999570846558,
+    "devicePixelRatio": 1.1699999570846558,
+    "logicalBounds": {
+      "x": 0,
+      "y": 0,
+      "width": 1642,
+      "height": 924
+    },
+    "logicalWorkArea": {
+      "x": 0,
+      "y": 0,
+      "width": 1642,
+      "height": 883
+    }
+  },
+  "build": {
+    "pnpmInstall": "exit=0 (reused 1988/2011 packages from D:\\kc-e2e-20261028\\tools\\pnpm-store\\v10, 57.1s)",
+    "buildPackages": "corepack pnpm -r --filter './packages/*' run build in PowerShell -> exit=0",
+    "buildNativeScreenshot": "portable MSVC (D:\\kc-screenshot-dpi-work\\msvc-portable) -> exit=0, screenshot-window-list.exe 281088 bytes, SHA256 E8E999C9619E80CE14C0F94ED141C048A4958250B9BD28D96D12BE3121CFB74A",
+    "buildNativeClamshell": "exit=0",
+    "buildRenderer": "vite build -> exit=0 (64s)",
+    "tsdown": "exit=0",
+    "prepareWindowsBash": "6161 files, 192 executables, 43.5 MiB -> exit=0"
+  },
+  "isolation": {
+    "env": "KIMI_CODE_HOME / LOCALAPPDATA / APPDATA / TEMP / TMP all under D:\\kc-pr5738, KIMI_DESKTOP_E2E=1 (suppresses auto DevTools), --user-data-dir=D:\\kc-pr5738\\user-data, CDP=19538, main inspector=19539",
+    "auth": "No login; local mock OpenAI provider at 127.0.0.1:18993 (model display name 'Local Mock E2E')"
+  },
+  "nativeConfigureOutputs": [
+    "2026-12-01T18:40:37.990Z INFO  [m5068] [screenshot] native-window=1247086 {\"ok\":true,\"style\":67108864,\"transitionResult\":0,\"fullscreenResult\":0,\"monitor\":{\"x\":0,\"y\":0,\"width\":1920,\"height\":1080}}",
+    "2026-12-01T18:42:04.322Z INFO  [m10444] [screenshot] native-window=1377962 {\"ok\":true,\"style\":67108864,\"transitionResult\":0,\"fullscreenResult\":0,\"monitor\":{\"x\":0,\"y\":0,\"width\":1920,\"height\":1080}}",
+    "2026-12-01T18:45:45.392Z INFO  [m10444] [screenshot] native-window=7800890 {\"ok\":true,\"style\":67108864,\"transitionResult\":0,\"fullscreenResult\":0,\"monitor\":{\"x\":0,\"y\":0,\"width\":1920,\"height\":1080}}",
+    "2026-12-01T18:47:45.835Z INFO  [m10444] [screenshot] native-window=7866426 {\"ok\":true,\"style\":67108864,\"transitionResult\":0,\"fullscreenResult\":0,\"monitor\":{\"x\":0,\"y\":0,\"width\":1920,\"height\":1080}}",
+    "2026-12-01T18:49:53.093Z INFO  [m10444] [screenshot] native-window=7931962 {\"ok\":true,\"style\":67108864,\"transitionResult\":0,\"fullscreenResult\":0,\"monitor\":{\"x\":0,\"y\":0,\"width\":1920,\"height\":1080}}",
+    "2026-12-01T18:53:51.540Z INFO  [m10444] [screenshot] native-window=1442598 {\"ok\":true,\"style\":67108864,\"transitionResult\":0,\"fullscreenResult\":0,\"monitor\":{\"x\":0,\"y\":0,\"width\":1920,\"height\":1080}}"
+  ],
+  "startupFailedCount": 0,
+  "finalRunLog": [
+    "2026-12-01T18:53:44.556Z INFO  [m10444] [screenshot] phase=capturing elapsed_ms=0 screens=1",
+    "2026-12-01T18:53:44.861Z INFO  [m10444] [screenshot] phase=sources-ready elapsed_ms=305 screens=1",
+    "2026-12-01T18:53:44.891Z INFO  [m10444] [screenshot] phase=captured elapsed_ms=335 screens=1",
+    "2026-12-01T18:53:44.891Z INFO  [m10444] [screenshot] phase=frames-encoded elapsed_ms=335 screens=1",
+    "2026-12-01T18:53:44.925Z INFO  [m10444] [screenshot] phase=frame-ready elapsed_ms=369 screens=1",
+    "2026-12-01T18:53:44.950Z INFO  [m10444] [screenshot] phase=visible elapsed_ms=394 screens=1",
+    "2026-12-01T18:53:49.906Z INFO  [m10444] [screenshot] phase=ok elapsed_ms=5350 screens=1",
+    "2026-12-01T18:53:51.540Z INFO  [m10444] [screenshot] native-window=1442598 {\"ok\":true,\"style\":67108864,\"transitionResult\":0,\"fullscreenResult\":0,\"monitor\":{\"x\":0,\"y\":0,\"width\":1920,\"height\":1080}}",
+    "2026-12-01T18:53:51.571Z INFO  [m10444] [screenshot] overlay-painted display=281035379 elapsed_ms=115 bounds={\"x\":0,\"y\":0,\"width\":1642,\"height\":924}"
+  ],
+  "pixelVerification": {
+    "frameNaturalSize": "1920x1080",
+    "frameCssRect": "1641.0256 x 923.0769 px (x1.17 = 1920.0 x 1080.0 exact)",
+    "liveOpticalVsFrozenFrame": {
+      "resolution": "1920x1080",
+      "comparedPixels": 2073600,
+      "MAE": 0.0041,
+      "diffPixelsOver8": 1055,
+      "diffPercent": 0.0509,
+      "diffNote": "Only diff bbox 1185,1036..1224,1075 is the newly added Kimi tray icon in taskbar between snaps; entire rest of screen identical"
+    },
+    "copyPathRegionCheck": {
+      "physicalDrag": "(320,180) -> (1280,760)",
+      "cssSelection": {
+        "x": 273.5043,
+        "y": 153.8462,
+        "width": 820.5128,
+        "height": 495.7265
+      },
+      "clipboardImageSize": "960x580",
+      "expectedLiveCrop": "(320,180,960,580)",
+      "diffPixelsOver8": 0,
+      "maxChannelDiff": 0,
+      "MAE": 0
+    },
+    "addToConversationFinalRun": {
+      "physicalDrag": "(320,140) -> (1280,680)",
+      "sizeBadge": "821 x 462 pt",
+      "exportedAttachmentSize": "960x540 (verified via composer blob image naturalWidth/naturalHeight)",
+      "hotkeyToVisibleMs": 493,
+      "mainPhaseVisibleMs": 394
+    }
+  },
+  "deliverables": {
+    "gif": {
+      "file": "kc5738-win117-screenshot-overlay.gif",
+      "width": 1280,
+      "height": 720,
+      "frames": 98,
+      "durationSec": 8.16,
+      "sizeBytes": 799588,
+      "sizeMiB": 0.763,
+      "sha256": "68be3df3d420529e7d68ff1c22e06b81b48d43349544e08cae48e94ce1c54d89"
+    },
+    "png": {
+      "file": "kc5738-win117-overlay-selection.png",
+      "width": 1920,
+      "height": 1080,
+      "sizeBytes": 185378,
+      "sha256": "ac8a171257eb48d77552504b9e6ff03fc432ebe237c017ac4da23478afc24539"
+    }
+  },
+  "restoration": {
+    "original": {
+      "RecordedAt": "2026-12-02T02:31:23.6588141+08:00",
+      "OS": "Microsoft Windows 11 Pro Build 26300 Version 10.0.26300",
+      "TextScaleFactor": 100,
+      "TaskbarStuckRects3_Byte8": "0x02",
+      "TaskbarAutoHide": false,
+      "Cursor": "342,577",
+      "Screens": [
+        {
+          "Device": "\\\\.\\DISPLAY1",
+          "X": 0,
+          "Y": 0,
+          "Width": 1920,
+          "Height": 1080,
+          "Primary": true
+        }
+      ],
+      "PerMonitorDpi": [],
+      "LockProcesses": []
+    },
+    "restored": {
+      "VerifiedAt": "2026-12-02T02:55:46.3283318+08:00",
+      "TextScaleFactor": 100,
+      "TaskbarStuckRects3_Byte8": "0x02",
+      "TaskbarAutoHide": false,
+      "Screens": [
+        {
+          "Device": "\\\\.\\DISPLAY1",
+          "Width": 1920,
+          "Height": 1080
+        }
+      ],
+      "LeftoverElectronProcesses": 0,
+      "LeftoverTestPorts": 2,
+      "CFreeGB": 21.37,
+      "DFreeGB": 546.83
+    },
+    "listeningTestPortsRemaining": 0,
+    "tempDirsRemoved": [
+      "user-data",
+      "localappdata",
+      "appdata",
+      "tmp",
+      "frames",
+      "kimi-home"
+    ],
+    "kept": "D:\\kc-pr5738\\repo (detached d9284c04 + built outputs), D:\\kc-pr5738\\scripts, D:\\kc-pr5738\\logs, D:\\kc-pr5738\\shots, D:\\kc-pr5738\\deliver, D:\\kc-pr5738\\workspace"
+  }
+}
